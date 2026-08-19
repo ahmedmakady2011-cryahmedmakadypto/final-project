@@ -1,0 +1,410 @@
+checkout_id,member_id,first_name,last_name,grade,neighborhood,membership_status,join_date,book_id,title,author,genre,pages,publication_year,publisher,checkout_date,return_date,member_checkout_count,source
+9263.0,1047,Sara,Rashad,Unknown,Heliopolis,Inactive,2024-06-25,517,Shadows on the Corniche,Hani Nagati,Mystery,338,2015.0,Delta House,2024-10-21,2024-11-07,16,Library Database
+9340.0,1072,Seif,Zaki,9.0,Zamalek,Active,2025-10-21,513,Circuits for Beginners,Galal Mounir,Science,294,2021.0,Oasis Books,2025-08-24,2025-09-01,14,Library Database
+9231.0,1053,Adam,Shafik,9.0,Heliopolis,Active,2024-01-03,523,Footsteps in the Dust,Laila Shokry,Historical,276,2018.0,Oasis Books,2024-02-04,2024-02-16,5,Library Database
+9129.0,1032,Nada,Zaki,7.0,Nasr City,Active,2025-10-19,513,Circuits for Beginners,Galal Mounir,Science,294,2021.0,Oasis Books,2025-06-21,2025-06-29,6,Library Database
+9370.0,1079,Rana,Osman,8.0,Shubra,Active,2024-10-27,511,Winter in Alexandria,Farida Anwar,Historical,117,2016.0,Nile Press,2025-11-11,2025-12-03,10,Library Database
+9082.0,1010,Nour,Nabil,6.0,Maadi,Active,2024-05-15,528,The Glass Beehive,Mona Kholoussy,Nature,114,2010.0,Delta House,2025-11-11,2025-11-18,18,Library Database
+9238.0,1057,Ahmed,Fahmy,8.0,Heliopolis,Active,2024-01-12,513,Circuits for Beginners,Galal Mounir,Science,294,2021.0,Oasis Books,2024-03-28,2024-04-08,10,Library Database
+9012.0,1010,Nour,Nabil,6.0,Maadi,Active,2024-05-15,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2025-02-17,Not recorded,18,Library Database
+9127.0,1024,Youssef,Hegazy,8.0,Nasr City,Inactive,2024-01-04,506,The Paper Boat Club,Aya Hafez,Friendship,183,Unknown,Nile Press,2025-06-13,Not recorded,17,Library Database
+9020.0,1016,Dina,Rashad,8.0,Maadi,Active,2023-04-24,506,The Paper Boat Club,Aya Hafez,Friendship,183,Unknown,Nile Press,2024-04-15,2024-05-04,7,Library Database
+9208.0,1044,Sherif,Saleh,7.0,Heliopolis,Active,2024-02-19,525,Storms and Sailboats,Mahmoud Rafei,Adventure,297,2015.0,Oasis Books,2024-07-10,2024-08-01,21,Library Database
+9319.0,1065,Adam,Fahmy,6.0,Zamalek,Active,2025-07-12,515,Songs of the Oasis,Hoda Bakry,Poetry,316,2022.0,Cairo Young Readers,2025-02-10,2025-02-21,17,Library Database
+9097.0,1018,Ahmed,Shafik,9.0,Maadi,Active,2023-01-28,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2025-10-05,2025-10-14,17,Library Database
+9137.0,1041,Nada,Rashad,7.0,Nasr City,Active,2024-04-02,519,Kites Over Cairo,Jasmine Wahdan,Friendship,157,2014.0,Nile Press,2025-07-27,2025-08-05,2,Library Database
+9157.0,1032,Nada,Zaki,7.0,Nasr City,Active,2025-10-19,525,Storms and Sailboats,Mahmoud Rafei,Adventure,297,2015.0,Oasis Books,2024-03-04,2024-04-03,6,Library Database
+9383.0,1070,Ahmed,Zaki,9.0,Zamalek,Active,2025-07-22,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2024-07-11,2024-07-31,3,Library Database
+9131.0,1034,Aya,Wahba,9.0,Nasr City,Active,2025-01-22,505,Letters to the Nile,Aya Hafez,Historical,216,2024.0,Oasis Books,2025-12-16,2025-12-25,25,Library Database
+9113.0,1027,Mostafa,Fouad,9.0,Nasr City,Active,2023-09-25,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2024-06-26,2024-07-08,18,Library Database
+9144.0,1024,Youssef,Hegazy,8.0,Nasr City,Inactive,2024-01-04,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2025-11-07,2025-11-25,17,Library Database
+9005.0,1008,Ziad,Saleh,8.0,Maadi,Active,2025-10-28,513,Circuits for Beginners,Galal Mounir,Science,294,2021.0,Oasis Books,2025-04-20,2025-04-29,19,Library Database
+9272.0,1044,Sherif,Saleh,7.0,Heliopolis,Active,2024-02-19,518,The Ninth Lighthouse,Hani Nagati,Adventure,163,2011.0,Delta House,2025-01-24,2025-02-04,21,Library Database
+9283.0,1072,Seif,Zaki,9.0,Zamalek,Active,2025-10-21,513,Circuits for Beginners,Galal Mounir,Science,294,2021.0,Oasis Books,2025-09-17,2025-09-25,14,Library Database
+9030.0,1018,Ahmed,Shafik,9.0,Maadi,Active,2023-01-28,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2025-03-09,Not recorded,17,Library Database
+9291.0,1065,Adam,Fahmy,6.0,Zamalek,Active,2025-07-12,526,The Clockwork Orchard,Mahmoud Rafei,Science Fiction,125,2016.0,Delta House,2024-03-25,2024-03-31,17,Library Database
+9369.0,1076,Dina,Wahba,7.0,Shubra,Active,2025-12-13,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2025-06-05,Not recorded,7,Library Database
+9225.0,1059,Lina,Halim,7.0,Heliopolis,Active,2024-01-06,516,The Beekeeper's Almanac,Hoda Bakry,Nature,241,2010.0,Nile Press,2025-08-06,2025-08-22,7,Library Database
+9256.0,1059,Lina,Halim,7.0,Heliopolis,Active,2024-01-06,521,A Garden of Equations,Karim Elwy,Science,211,2024.0,Cairo Young Readers,2025-07-09,Not recorded,7,Library Database
+9234.0,1053,Adam,Shafik,9.0,Heliopolis,Active,2024-01-03,525,Storms and Sailboats,Mahmoud Rafei,Adventure,297,2015.0,Oasis Books,2024-02-13,2024-03-06,5,Library Database
+9152.0,1030,Reem,Osman,Unknown,Nasr City,Active,2025-04-01,525,Storms and Sailboats,Mahmoud Rafei,Adventure,297,2015.0,Oasis Books,2025-01-03,Not recorded,16,Library Database
+9063.0,1018,Ahmed,Shafik,9.0,Maadi,Active,2023-01-28,515,Songs of the Oasis,Hoda Bakry,Poetry,316,2022.0,Cairo Young Readers,2024-10-22,Not recorded,17,Library Database
+9161.0,1040,Dina,Adel,9.0,Nasr City,Active,2025-12-26,519,Kites Over Cairo,Jasmine Wahdan,Friendship,157,2014.0,Nile Press,2025-10-11,2025-11-01,2,Library Database
+9206.0,1050,Fares,Adel,6.0,Heliopolis,Inactive,2025-09-10,519,Kites Over Cairo,Jasmine Wahdan,Friendship,157,2014.0,Nile Press,2024-03-17,Not recorded,11,Library Database
+9031.0,1020,Rana,Fouad,6.0,Maadi,Active,2025-12-04,530,The Sandstone Key,Sara Tantawy,Adventure,208,2012.0,Oasis Books,2025-12-28,2026-01-05,7,Library Database
+9189.0,1032,Nada,Zaki,7.0,Nasr City,Active,2025-10-19,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2025-12-08,2025-12-16,6,Library Database
+9288.0,1065,Adam,Fahmy,6.0,Zamalek,Active,2025-07-12,519,Kites Over Cairo,Jasmine Wahdan,Friendship,157,2014.0,Nile Press,2025-03-20,2025-03-31,17,Library Database
+9236.0,1052,Retaj,Adel,7.0,Heliopolis,Active,2025-06-07,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2024-09-02,2024-09-29,1,Library Database
+9360.0,1077,Lina,Rashad,6.0,Shubra,Active,2023-07-08,520,The Copper Telescope,Jasmine Wahdan,Science Fiction,136,2009.0,Oasis Books,2024-03-04,2024-03-16,6,Library Database
+9111.0,1027,Mostafa,Fouad,9.0,Nasr City,Active,2023-09-25,510,The Missing Metronome,Diaa Sultan,Mystery,134,2013.0,Cairo Young Readers,2024-09-12,2024-10-03,18,Library Database
+9342.0,1068,Layla,Hegazy,8.0,Zamalek,Inactive,2025-02-24,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2025-05-28,2025-06-27,6,Library Database
+9380.0,1022,Youssef,Fouad,7.0,Maadi,Active,2025-02-28,513,Circuits for Beginners,Galal Mounir,Science,294,2021.0,Oasis Books,2024-04-22,2024-04-28,6,Library Database
+9302.0,1061,Ziad,Fahmy,9.0,Zamalek,Inactive,2023-04-27,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2024-06-22,Not recorded,8,Library Database
+9173.0,1027,Mostafa,Fouad,9.0,Nasr City,Active,2023-09-25,532,The Last Bookmark,Samir Zohdy,Friendship,337,2017.0,Oasis Books,2025-03-10,2025-04-06,18,Library Database
+9019.0,1014,Habiba,Nabil,6.0,Maadi,Active,2024-07-09,513,Circuits for Beginners,Galal Mounir,Science,294,2021.0,Oasis Books,2024-03-06,2024-03-23,1,Library Database
+9143.0,1024,Youssef,Hegazy,8.0,Nasr City,Inactive,2024-01-04,518,The Ninth Lighthouse,Hani Nagati,Adventure,163,2011.0,Delta House,2025-10-02,Not recorded,17,Library Database
+9222.0,1050,Fares,Adel,6.0,Heliopolis,Inactive,2025-09-10,505,Letters to the Nile,Aya Hafez,Historical,216,2024.0,Oasis Books,2024-01-09,2024-02-01,11,Library Database
+9101.0,1020,Rana,Fouad,6.0,Maadi,Active,2025-12-04,532,The Last Bookmark,Samir Zohdy,Friendship,337,2017.0,Oasis Books,2025-05-25,2025-06-15,7,Library Database
+9316.0,1065,Adam,Fahmy,6.0,Zamalek,Active,2025-07-12,513,Circuits for Beginners,Galal Mounir,Science,294,2021.0,Oasis Books,2024-08-25,2024-09-17,17,Library Database
+9148.0,1027,Mostafa,Fouad,9.0,Nasr City,Active,2023-09-25,532,The Last Bookmark,Samir Zohdy,Friendship,337,2017.0,Oasis Books,2025-07-05,2025-07-26,18,Library Database
+9070.0,1018,Ahmed,Shafik,9.0,Maadi,Active,2023-01-28,513,Circuits for Beginners,Galal Mounir,Science,294,2021.0,Oasis Books,2025-01-08,2025-02-01,17,Library Database
+9139.0,1036,Lina,Zaki,7.0,Nasr City,Active,2025-08-05,521,A Garden of Equations,Karim Elwy,Science,211,2024.0,Cairo Young Readers,2024-03-14,2024-03-20,1,Library Database
+9043.0,1005,Youssef,Halim,9.0,Maadi,Active,2024-05-05,505,Letters to the Nile,Aya Hafez,Historical,216,2024.0,Oasis Books,2024-01-26,2024-02-04,3,Library Database
+9187.0,1034,Aya,Wahba,9.0,Nasr City,Active,2025-01-22,502,Desert Compass,Amina Darwish,Adventure,109,2018.0,Delta House,2024-08-11,Not recorded,25,Library Database
+9269.0,1054,Retaj,Fahmy,6.0,Heliopolis,Inactive,2024-03-21,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2025-01-26,2025-01-31,6,Library Database
+9056.0,1010,Nour,Nabil,6.0,Maadi,Active,2024-05-15,519,Kites Over Cairo,Jasmine Wahdan,Friendship,157,2014.0,Nile Press,2025-07-11,2025-07-27,18,Library Database
+9057.0,1020,Rana,Fouad,6.0,Maadi,Active,2025-12-04,519,Kites Over Cairo,Jasmine Wahdan,Friendship,157,2014.0,Nile Press,2025-02-03,Not recorded,7,Library Database
+9140.0,1034,Aya,Wahba,9.0,Nasr City,Active,2025-01-22,513,Circuits for Beginners,Galal Mounir,Science,294,2021.0,Oasis Books,2025-03-06,2025-04-02,25,Library Database
+9209.0,1058,Lina,Mansour,8.0,Heliopolis,Active,2025-07-20,525,Storms and Sailboats,Mahmoud Rafei,Adventure,297,2015.0,Oasis Books,2024-11-22,2024-12-12,3,Library Database
+9249.0,1057,Ahmed,Fahmy,8.0,Heliopolis,Active,2024-01-12,519,Kites Over Cairo,Jasmine Wahdan,Friendship,157,2014.0,Nile Press,2024-10-17,2024-11-03,10,Library Database
+9058.0,1006,Layla,Mansour,6.0,Maadi,Inactive,2024-02-12,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2025-03-18,2025-04-09,1,Library Database
+9366.0,1079,Rana,Osman,8.0,Shubra,Active,2024-10-27,503,The Lantern Maker,Adel Roushdy,Historical,259,Unknown,Nile Press,2024-06-23,2024-07-23,10,Library Database
+9218.0,1044,Sherif,Saleh,7.0,Heliopolis,Active,2024-02-19,532,The Last Bookmark,Samir Zohdy,Friendship,337,2017.0,Oasis Books,2025-04-23,2025-05-04,21,Library Database
+9355.0,1075,Malak,Fahmy,7.0,Shubra,Active,2024-10-28,515,Songs of the Oasis,Hoda Bakry,Poetry,316,2022.0,Cairo Young Readers,2024-11-10,2024-12-02,9,Library Database
+9205.0,1053,Adam,Shafik,9.0,Heliopolis,Active,2024-01-03,525,Storms and Sailboats,Mahmoud Rafei,Adventure,297,2015.0,Oasis Books,2024-12-02,2024-12-14,5,Library Database
+9025.0,1001,Salma,Ibrahim,8.0,Maadi,Active,2023-04-05,525,Storms and Sailboats,Mahmoud Rafei,Adventure,297,2015.0,Oasis Books,2024-10-24,2024-11-07,1,Library Database
+9124.0,1024,Youssef,Hegazy,8.0,Nasr City,Inactive,2024-01-04,525,Storms and Sailboats,Mahmoud Rafei,Adventure,297,2015.0,Oasis Books,2025-10-14,2025-11-13,17,Library Database
+9034.0,1015,Hamza,Sabry,7.0,Maadi,Inactive,2025-08-13,511,Winter in Alexandria,Farida Anwar,Historical,117,2016.0,Nile Press,2025-10-13,Not recorded,3,Library Database
+9181.0,1041,Nada,Rashad,7.0,Nasr City,Active,2024-04-02,509,Marbles and Mirrors,Diaa Sultan,Mystery,221,2011.0,Nile Press,2025-03-24,Not recorded,2,Library Database
+9171.0,1027,Mostafa,Fouad,9.0,Nasr City,Active,2023-09-25,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2025-05-23,2025-06-19,18,Library Database
+9318.0,1067,Aya,Ibrahim,7.0,Zamalek,Inactive,2024-07-03,513,Circuits for Beginners,Galal Mounir,Science,294,2021.0,Oasis Books,2025-07-23,2025-08-17,3,Library Database
+9296.0,1065,Adam,Fahmy,6.0,Zamalek,Active,2025-07-12,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2024-12-15,2025-01-11,17,Library Database
+9348.0,1075,Malak,Fahmy,7.0,Shubra,Active,2024-10-28,532,The Last Bookmark,Samir Zohdy,Friendship,337,2017.0,Oasis Books,2024-07-28,2024-08-25,9,Library Database
+9141.0,1027,Mostafa,Fouad,9.0,Nasr City,Active,2023-09-25,529,Riddles of the Red Sea,Sara Tantawy,Mystery,298,Unknown,Cairo Young Readers,2025-02-09,2025-03-03,18,Library Database
+9094.0,1022,Youssef,Fouad,7.0,Maadi,Active,2025-02-28,527,Notes from the Delta,Mona Kholoussy,Nature,328,2017.0,Delta House,2024-11-22,2024-12-08,6,Library Database
+9280.0,1054,Retaj,Fahmy,6.0,Heliopolis,Inactive,2024-03-21,517,Shadows on the Corniche,Hani Nagati,Mystery,338,2015.0,Delta House,2024-09-06,2024-09-15,6,Library Database
+9211.0,1044,Sherif,Saleh,7.0,Heliopolis,Active,2024-02-19,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2025-04-28,2025-05-25,21,Library Database
+9294.0,1067,Aya,Ibrahim,7.0,Zamalek,Inactive,2024-07-03,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2024-11-26,Not recorded,3,Library Database
+9372.0,1076,Dina,Wahba,7.0,Shubra,Active,2025-12-13,519,Kites Over Cairo,Jasmine Wahdan,Friendship,157,2014.0,Nile Press,2025-03-06,2025-04-02,7,Library Database
+9112.0,1031,Ali,Fahmy,8.0,Nasr City,Active,2023-09-08,521,A Garden of Equations,Karim Elwy,Science,211,2024.0,Cairo Young Readers,2024-07-28,2024-08-22,1,Library Database
+9001.0,1008,Ziad,Saleh,8.0,Maadi,Active,2025-10-28,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2025-08-23,2025-08-28,19,Library Database
+9328.0,1070,Ahmed,Zaki,9.0,Zamalek,Active,2025-07-22,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2024-01-28,Not recorded,3,Library Database
+9075.0,1018,Ahmed,Shafik,9.0,Maadi,Active,2023-01-28,510,The Missing Metronome,Diaa Sultan,Mystery,134,2013.0,Cairo Young Readers,2024-07-01,Not recorded,17,Library Database
+9149.0,1032,Nada,Zaki,7.0,Nasr City,Active,2025-10-19,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2025-02-09,2025-02-18,6,Library Database
+9165.0,1030,Reem,Osman,Unknown,Nasr City,Active,2025-04-01,519,Kites Over Cairo,Jasmine Wahdan,Friendship,157,2014.0,Nile Press,2025-03-27,2025-04-02,16,Library Database
+9255.0,1044,Sherif,Saleh,7.0,Heliopolis,Active,2024-02-19,509,Marbles and Mirrors,Diaa Sultan,Mystery,221,2011.0,Nile Press,2025-05-24,2025-06-13,21,Library Database
+9304.0,1068,Layla,Hegazy,8.0,Zamalek,Inactive,2025-02-24,519,Kites Over Cairo,Jasmine Wahdan,Friendship,157,2014.0,Nile Press,2024-04-16,2024-05-09,6,Library Database
+9322.0,1061,Ziad,Fahmy,9.0,Zamalek,Inactive,2023-04-27,510,The Missing Metronome,Diaa Sultan,Mystery,134,2013.0,Cairo Young Readers,2025-10-20,2025-11-15,8,Library Database
+9317.0,1061,Ziad,Fahmy,9.0,Zamalek,Inactive,2023-04-27,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2024-01-26,2024-02-09,8,Library Database
+9271.0,1044,Sherif,Saleh,7.0,Heliopolis,Active,2024-02-19,513,Circuits for Beginners,Galal Mounir,Science,294,2021.0,Oasis Books,2025-04-26,2025-05-06,21,Library Database
+9186.0,1034,Aya,Wahba,9.0,Nasr City,Active,2025-01-22,516,The Beekeeper's Almanac,Hoda Bakry,Nature,241,2010.0,Nile Press,2025-07-17,2025-08-03,25,Library Database
+9333.0,1072,Seif,Zaki,9.0,Zamalek,Active,2025-10-21,520,The Copper Telescope,Jasmine Wahdan,Science Fiction,136,2009.0,Oasis Books,2025-06-03,2025-06-08,14,Library Database
+9188.0,1023,Hassan,Rashad,8.0,Nasr City,Inactive,Unknown,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2025-05-11,2025-06-08,1,Library Database
+9371.0,1079,Rana,Osman,8.0,Shubra,Active,2024-10-27,528,The Glass Beehive,Mona Kholoussy,Nature,114,2010.0,Delta House,2025-04-22,2025-05-02,10,Library Database
+9036.0,1010,Nour,Nabil,6.0,Maadi,Active,2024-05-15,515,Songs of the Oasis,Hoda Bakry,Poetry,316,2022.0,Cairo Young Readers,2024-11-27,2024-12-24,18,Library Database
+9163.0,1034,Aya,Wahba,9.0,Nasr City,Active,2025-01-22,531,Voices in the Library,Samir Zohdy,Friendship,272,2018.0,Oasis Books,2025-12-28,2026-01-02,25,Library Database
+9091.0,1008,Ziad,Saleh,8.0,Maadi,Active,2025-10-28,525,Storms and Sailboats,Mahmoud Rafei,Adventure,297,2015.0,Oasis Books,2024-06-03,2024-06-12,19,Library Database
+9092.0,1019,Mostafa,Wahba,6.0,Maadi,Inactive,2024-07-20,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2025-03-20,2025-03-27,3,Library Database
+9040.0,1016,Dina,Rashad,8.0,Maadi,Active,2023-04-24,529,Riddles of the Red Sea,Sara Tantawy,Mystery,298,Unknown,Cairo Young Readers,2025-01-23,2025-02-11,7,Library Database
+9376.0,1024,Youssef,Hegazy,8.0,Nasr City,Inactive,2024-01-04,518,The Ninth Lighthouse,Hani Nagati,Adventure,163,2011.0,Delta House,2025-10-22,2025-11-04,17,Library Database
+9033.0,1020,Rana,Fouad,6.0,Maadi,Active,2025-12-04,522,The Puzzle Merchant,Karim Elwy,Mystery,104,2016.0,Cairo Young Readers,2025-02-26,2025-03-11,7,Library Database
+9341.0,1065,Adam,Fahmy,6.0,Zamalek,Active,2025-07-12,516,The Beekeeper's Almanac,Hoda Bakry,Nature,241,2010.0,Nile Press,2025-02-19,2025-03-09,17,Library Database
+9247.0,1044,Sherif,Saleh,7.0,Heliopolis,Active,2024-02-19,510,The Missing Metronome,Diaa Sultan,Mystery,134,2013.0,Cairo Young Readers,2025-02-01,2025-02-23,21,Library Database
+9184.0,1026,Nada,Saleh,7.0,Nasr City,Inactive,2023-11-16,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2024-12-15,2025-01-11,3,Library Database
+9228.0,1044,Sherif,Saleh,7.0,Heliopolis,Active,2024-02-19,516,The Beekeeper's Almanac,Hoda Bakry,Nature,241,2010.0,Nile Press,2024-12-05,2024-12-26,21,Library Database
+9331.0,1065,Adam,Fahmy,6.0,Zamalek,Active,2025-07-12,525,Storms and Sailboats,Mahmoud Rafei,Adventure,297,2015.0,Oasis Books,2025-02-17,2025-02-23,17,Library Database
+9207.0,1044,Sherif,Saleh,7.0,Heliopolis,Active,2024-02-19,527,Notes from the Delta,Mona Kholoussy,Nature,328,2017.0,Delta House,2025-10-20,2025-11-04,21,Library Database
+9323.0,1072,Seif,Zaki,9.0,Zamalek,Active,2025-10-21,519,Kites Over Cairo,Jasmine Wahdan,Friendship,157,2014.0,Nile Press,2024-01-23,2024-01-28,14,Library Database
+9337.0,1072,Seif,Zaki,9.0,Zamalek,Active,2025-10-21,529,Riddles of the Red Sea,Sara Tantawy,Mystery,298,Unknown,Cairo Young Readers,2024-11-13,Not recorded,14,Library Database
+9326.0,1062,Tarek,Adel,7.0,Zamalek,Active,2023-01-22,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2024-08-15,2024-08-21,7,Library Database
+9128.0,1024,Youssef,Hegazy,8.0,Nasr City,Inactive,2024-01-04,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2025-06-12,2025-06-19,17,Library Database
+9123.0,1027,Mostafa,Fouad,9.0,Nasr City,Active,2023-09-25,511,Winter in Alexandria,Farida Anwar,Historical,117,2016.0,Nile Press,2025-03-23,2025-04-11,18,Library Database
+9003.0,1015,Hamza,Sabry,7.0,Maadi,Inactive,2025-08-13,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2024-08-04,2024-08-13,3,Library Database
+9066.0,1005,Youssef,Halim,9.0,Maadi,Active,2024-05-05,513,Circuits for Beginners,Galal Mounir,Science,294,2021.0,Oasis Books,2025-07-15,2025-07-31,3,Library Database
+9053.0,1008,Ziad,Saleh,8.0,Maadi,Active,2025-10-28,516,The Beekeeper's Almanac,Hoda Bakry,Nature,241,2010.0,Nile Press,2025-07-20,2025-08-08,19,Library Database
+9052.0,1019,Mostafa,Wahba,6.0,Maadi,Inactive,2024-07-20,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2024-06-20,2024-06-29,3,Library Database
+9162.0,1030,Reem,Osman,Unknown,Nasr City,Active,2025-04-01,519,Kites Over Cairo,Jasmine Wahdan,Friendship,157,2014.0,Nile Press,2025-08-27,2025-09-11,16,Library Database
+9027.0,1018,Ahmed,Shafik,9.0,Maadi,Active,2023-01-28,519,Kites Over Cairo,Jasmine Wahdan,Friendship,157,2014.0,Nile Press,2024-11-04,Not recorded,17,Library Database
+9194.0,1024,Youssef,Hegazy,8.0,Nasr City,Inactive,2024-01-04,513,Circuits for Beginners,Galal Mounir,Science,294,2021.0,Oasis Books,2024-09-17,2024-10-09,17,Library Database
+9120.0,1034,Aya,Wahba,9.0,Nasr City,Active,2025-01-22,526,The Clockwork Orchard,Mahmoud Rafei,Science Fiction,125,2016.0,Delta House,2025-06-06,2025-06-26,25,Library Database
+9182.0,1037,Retaj,Kamel,Unknown,Nasr City,Inactive,2023-08-26,525,Storms and Sailboats,Mahmoud Rafei,Adventure,297,2015.0,Oasis Books,2024-05-19,2024-06-03,2,Library Database
+9241.0,1059,Lina,Halim,7.0,Heliopolis,Active,2024-01-06,519,Kites Over Cairo,Jasmine Wahdan,Friendship,157,2014.0,Nile Press,2025-01-04,2025-01-11,7,Library Database
+9172.0,1030,Reem,Osman,Unknown,Nasr City,Active,2025-04-01,513,Circuits for Beginners,Galal Mounir,Science,294,2021.0,Oasis Books,2025-05-04,2025-05-26,16,Library Database
+9193.0,1034,Aya,Wahba,9.0,Nasr City,Active,2025-01-22,519,Kites Over Cairo,Jasmine Wahdan,Friendship,157,2014.0,Nile Press,2024-09-15,2024-10-01,25,Library Database
+9100.0,1010,Nour,Nabil,6.0,Maadi,Active,2024-05-15,513,Circuits for Beginners,Galal Mounir,Science,294,2021.0,Oasis Books,2025-08-27,2025-09-22,18,Library Database
+9227.0,1059,Lina,Halim,7.0,Heliopolis,Active,2024-01-06,513,Circuits for Beginners,Galal Mounir,Science,294,2021.0,Oasis Books,2024-11-02,2024-11-20,7,Library Database
+9110.0,1030,Reem,Osman,Unknown,Nasr City,Active,2025-04-01,506,The Paper Boat Club,Aya Hafez,Friendship,183,Unknown,Nile Press,2024-05-14,2024-05-30,16,Library Database
+9021.0,1008,Ziad,Saleh,8.0,Maadi,Active,2025-10-28,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2025-05-22,2025-05-29,19,Library Database
+9007.0,1008,Ziad,Saleh,8.0,Maadi,Active,2025-10-28,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2025-03-15,2025-03-31,19,Library Database
+9365.0,1075,Malak,Fahmy,7.0,Shubra,Active,2024-10-28,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2024-01-17,2024-02-01,9,Library Database
+9142.0,1027,Mostafa,Fouad,9.0,Nasr City,Active,2023-09-25,516,The Beekeeper's Almanac,Hoda Bakry,Nature,241,2010.0,Nile Press,2024-09-21,2024-10-14,18,Library Database
+9073.0,1008,Ziad,Saleh,8.0,Maadi,Active,2025-10-28,513,Circuits for Beginners,Galal Mounir,Science,294,2021.0,Oasis Books,2025-02-13,Not recorded,19,Library Database
+9024.0,1010,Nour,Nabil,6.0,Maadi,Active,2024-05-15,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2025-01-27,2025-02-09,18,Library Database
+9067.0,1008,Ziad,Saleh,8.0,Maadi,Active,2025-10-28,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2024-01-05,2024-01-29,19,Library Database
+9324.0,1061,Ziad,Fahmy,9.0,Zamalek,Inactive,2023-04-27,529,Riddles of the Red Sea,Sara Tantawy,Mystery,298,Unknown,Cairo Young Readers,2025-03-12,2025-04-10,8,Library Database
+9250.0,1044,Sherif,Saleh,7.0,Heliopolis,Active,2024-02-19,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2025-08-05,2025-08-23,21,Library Database
+9090.0,1016,Dina,Rashad,8.0,Maadi,Active,2023-04-24,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2025-02-18,2025-03-04,7,Library Database
+9198.0,1027,Mostafa,Fouad,9.0,Nasr City,Active,2023-09-25,524,The Weaver's Daughter,Laila Shokry,Historical,114,2016.0,Cairo Young Readers,2024-10-03,2024-10-19,18,Library Database
+9046.0,1022,Youssef,Fouad,7.0,Maadi,Active,2025-02-28,513,Circuits for Beginners,Galal Mounir,Science,294,2021.0,Oasis Books,2024-02-22,Not recorded,6,Library Database
+9115.0,1034,Aya,Wahba,9.0,Nasr City,Active,2025-01-22,502,Desert Compass,Amina Darwish,Adventure,109,2018.0,Delta House,2025-12-16,2026-01-15,25,Library Database
+9310.0,1067,Aya,Ibrahim,7.0,Zamalek,Inactive,2024-07-03,511,Winter in Alexandria,Farida Anwar,Historical,117,2016.0,Nile Press,2024-02-04,2024-02-12,3,Library Database
+9357.0,1077,Lina,Rashad,6.0,Shubra,Active,2023-07-08,516,The Beekeeper's Almanac,Hoda Bakry,Nature,241,2010.0,Nile Press,2024-07-26,2024-08-15,6,Library Database
+9286.0,1072,Seif,Zaki,9.0,Zamalek,Active,2025-10-21,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2024-08-09,2024-08-16,14,Library Database
+9354.0,1079,Rana,Osman,8.0,Shubra,Active,2024-10-27,502,Desert Compass,Amina Darwish,Adventure,109,2018.0,Delta House,2024-03-09,2024-03-18,10,Library Database
+9290.0,1065,Adam,Fahmy,6.0,Zamalek,Active,2025-07-12,519,Kites Over Cairo,Jasmine Wahdan,Friendship,157,2014.0,Nile Press,2025-10-09,Not recorded,17,Library Database
+9257.0,1047,Sara,Rashad,Unknown,Heliopolis,Inactive,2024-06-25,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2024-10-18,2024-11-16,16,Library Database
+9261.0,1047,Sara,Rashad,Unknown,Heliopolis,Inactive,2024-06-25,509,Marbles and Mirrors,Diaa Sultan,Mystery,221,2011.0,Nile Press,2025-09-02,2025-09-18,16,Library Database
+9119.0,1024,Youssef,Hegazy,8.0,Nasr City,Inactive,2024-01-04,518,The Ninth Lighthouse,Hani Nagati,Adventure,163,2011.0,Delta House,2025-02-26,2025-03-15,17,Library Database
+9313.0,1068,Layla,Hegazy,8.0,Zamalek,Inactive,2025-02-24,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2024-12-13,2024-12-19,6,Library Database
+9213.0,1050,Fares,Adel,6.0,Heliopolis,Inactive,2025-09-10,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2024-05-07,2024-05-14,11,Library Database
+9051.0,1003,Bassel,Hegazy,6.0,Maadi,Active,2025-04-23,513,Circuits for Beginners,Galal Mounir,Science,294,2021.0,Oasis Books,2025-07-22,2025-08-18,9,Library Database
+9093.0,1008,Ziad,Saleh,8.0,Maadi,Active,2025-10-28,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2025-03-22,2025-04-19,19,Library Database
+9274.0,1054,Retaj,Fahmy,6.0,Heliopolis,Inactive,2024-03-21,522,The Puzzle Merchant,Karim Elwy,Mystery,104,2016.0,Cairo Young Readers,2024-09-06,2024-09-17,6,Library Database
+9292.0,1074,Mostafa,Saleh,8.0,Zamalek,Active,2025-11-21,525,Storms and Sailboats,Mahmoud Rafei,Adventure,297,2015.0,Oasis Books,2024-12-28,2025-01-06,2,Library Database
+9009.0,1022,Youssef,Fouad,7.0,Maadi,Active,2025-02-28,506,The Paper Boat Club,Aya Hafez,Friendship,183,Unknown,Nile Press,2025-04-28,2025-05-04,6,Library Database
+9064.0,1008,Ziad,Saleh,8.0,Maadi,Active,2025-10-28,502,Desert Compass,Amina Darwish,Adventure,109,2018.0,Delta House,2025-06-12,2025-06-21,19,Library Database
+9169.0,1030,Reem,Osman,Unknown,Nasr City,Active,2025-04-01,513,Circuits for Beginners,Galal Mounir,Science,294,2021.0,Oasis Books,2025-11-25,Not recorded,16,Library Database
+9358.0,1077,Lina,Rashad,6.0,Shubra,Active,2023-07-08,513,Circuits for Beginners,Galal Mounir,Science,294,2021.0,Oasis Books,2025-07-09,2025-07-24,6,Library Database
+9297.0,1065,Adam,Fahmy,6.0,Zamalek,Active,2025-07-12,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2025-04-14,Not recorded,17,Library Database
+9214.0,1058,Lina,Mansour,8.0,Heliopolis,Active,2025-07-20,525,Storms and Sailboats,Mahmoud Rafei,Adventure,297,2015.0,Oasis Books,2024-09-24,Not recorded,3,Library Database
+9008.0,1010,Nour,Nabil,6.0,Maadi,Active,2024-05-15,520,The Copper Telescope,Jasmine Wahdan,Science Fiction,136,2009.0,Oasis Books,2025-08-11,Not recorded,18,Library Database
+9237.0,1057,Ahmed,Fahmy,8.0,Heliopolis,Active,2024-01-12,513,Circuits for Beginners,Galal Mounir,Science,294,2021.0,Oasis Books,2024-02-22,Not recorded,10,Library Database
+9303.0,1061,Ziad,Fahmy,9.0,Zamalek,Inactive,2023-04-27,509,Marbles and Mirrors,Diaa Sultan,Mystery,221,2011.0,Nile Press,2025-12-23,2026-01-10,8,Library Database
+9338.0,1072,Seif,Zaki,9.0,Zamalek,Active,2025-10-21,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2024-07-16,Not recorded,14,Library Database
+9343.0,1075,Malak,Fahmy,7.0,Shubra,Active,2024-10-28,529,Riddles of the Red Sea,Sara Tantawy,Mystery,298,Unknown,Cairo Young Readers,2024-10-04,2024-10-14,9,Library Database
+9130.0,1024,Youssef,Hegazy,8.0,Nasr City,Inactive,2024-01-04,503,The Lantern Maker,Adel Roushdy,Historical,259,Unknown,Nile Press,2025-09-04,2025-09-17,17,Library Database
+9192.0,1027,Mostafa,Fouad,9.0,Nasr City,Active,2023-09-25,519,Kites Over Cairo,Jasmine Wahdan,Friendship,157,2014.0,Nile Press,2025-09-26,2025-10-07,18,Library Database
+9017.0,1018,Ahmed,Shafik,9.0,Maadi,Active,2023-01-28,519,Kites Over Cairo,Jasmine Wahdan,Friendship,157,2014.0,Nile Press,2024-08-06,2024-08-11,17,Library Database
+9266.0,1053,Adam,Shafik,9.0,Heliopolis,Active,2024-01-03,519,Kites Over Cairo,Jasmine Wahdan,Friendship,157,2014.0,Nile Press,2024-06-01,2024-06-15,5,Library Database
+9132.0,1035,Karim,Fahmy,9.0,Nasr City,Inactive,2025-06-26,511,Winter in Alexandria,Farida Anwar,Historical,117,2016.0,Nile Press,2025-02-26,2025-03-13,1,Library Database
+9015.0,1010,Nour,Nabil,6.0,Maadi,Active,2024-05-15,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2025-09-02,2025-09-14,18,Library Database
+9362.0,1079,Rana,Osman,8.0,Shubra,Active,2024-10-27,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2024-03-08,2024-04-07,10,Library Database
+9262.0,1054,Retaj,Fahmy,6.0,Heliopolis,Inactive,2024-03-21,524,The Weaver's Daughter,Laila Shokry,Historical,114,2016.0,Cairo Young Readers,2024-02-25,2024-03-22,6,Library Database
+9336.0,1061,Ziad,Fahmy,9.0,Zamalek,Inactive,2023-04-27,528,The Glass Beehive,Mona Kholoussy,Nature,114,2010.0,Delta House,2024-04-18,2024-05-15,8,Library Database
+9105.0,1027,Mostafa,Fouad,9.0,Nasr City,Active,2023-09-25,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2025-03-05,2025-03-25,18,Library Database
+9055.0,1015,Hamza,Sabry,7.0,Maadi,Inactive,2025-08-13,525,Storms and Sailboats,Mahmoud Rafei,Adventure,297,2015.0,Oasis Books,2025-08-08,2025-08-27,3,Library Database
+9183.0,1027,Mostafa,Fouad,9.0,Nasr City,Active,2023-09-25,532,The Last Bookmark,Samir Zohdy,Friendship,337,2017.0,Oasis Books,2025-03-28,2025-04-10,18,Library Database
+9049.0,1010,Nour,Nabil,6.0,Maadi,Active,2024-05-15,514,The Robot in Row Nine,Galal Mounir,Science Fiction,328,2023.0,Cairo Young Readers,2025-09-08,Not recorded,18,Library Database
+9307.0,1072,Seif,Zaki,9.0,Zamalek,Active,2025-10-21,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2025-06-10,2025-07-09,14,Library Database
+9166.0,1032,Nada,Zaki,7.0,Nasr City,Active,2025-10-19,519,Kites Over Cairo,Jasmine Wahdan,Friendship,157,2014.0,Nile Press,2024-01-15,2024-01-24,6,Library Database
+9155.0,1028,Hassan,Adel,9.0,Nasr City,Active,2025-11-12,525,Storms and Sailboats,Mahmoud Rafei,Adventure,297,2015.0,Oasis Books,2025-07-12,2025-07-18,3,Library Database
+9240.0,1050,Fares,Adel,6.0,Heliopolis,Inactive,2025-09-10,525,Storms and Sailboats,Mahmoud Rafei,Adventure,297,2015.0,Oasis Books,2025-07-25,2025-08-24,11,Library Database
+9197.0,1030,Reem,Osman,Unknown,Nasr City,Active,2025-04-01,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2025-11-26,2025-12-01,16,Library Database
+9375.0,1034,Aya,Wahba,9.0,Nasr City,Active,2025-01-22,525,Storms and Sailboats,Mahmoud Rafei,Adventure,297,2015.0,Oasis Books,2025-10-27,2025-11-15,25,Library Database
+9114.0,1034,Aya,Wahba,9.0,Nasr City,Active,2025-01-22,516,The Beekeeper's Almanac,Hoda Bakry,Nature,241,2010.0,Nile Press,2025-03-02,2025-03-17,25,Library Database
+9077.0,1008,Ziad,Saleh,8.0,Maadi,Active,2025-10-28,514,The Robot in Row Nine,Galal Mounir,Science Fiction,328,2023.0,Cairo Young Readers,2024-07-28,2024-08-12,19,Library Database
+9260.0,1044,Sherif,Saleh,7.0,Heliopolis,Active,2024-02-19,518,The Ninth Lighthouse,Hani Nagati,Adventure,163,2011.0,Delta House,2025-07-03,2025-07-27,21,Library Database
+9059.0,1016,Dina,Rashad,8.0,Maadi,Active,2023-04-24,518,The Ninth Lighthouse,Hani Nagati,Adventure,163,2011.0,Delta House,2025-06-28,2025-07-27,7,Library Database
+9332.0,1062,Tarek,Adel,7.0,Zamalek,Active,2023-01-22,522,The Puzzle Merchant,Karim Elwy,Mystery,104,2016.0,Cairo Young Readers,2024-07-03,Not recorded,7,Library Database
+9378.0,1018,Ahmed,Shafik,9.0,Maadi,Active,2023-01-28,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2024-09-05,2024-09-21,17,Library Database
+9179.0,1027,Mostafa,Fouad,9.0,Nasr City,Active,2023-09-25,517,Shadows on the Corniche,Hani Nagati,Mystery,338,2015.0,Delta House,2024-11-19,2024-12-17,18,Library Database
+9126.0,1034,Aya,Wahba,9.0,Nasr City,Active,2025-01-22,529,Riddles of the Red Sea,Sara Tantawy,Mystery,298,Unknown,Cairo Young Readers,2024-10-22,2024-10-28,25,Library Database
+9072.0,1007,Sherif,Fouad,6.0,Maadi,Active,2025-08-18,513,Circuits for Beginners,Galal Mounir,Science,294,2021.0,Oasis Books,2025-03-05,2025-04-01,3,Library Database
+9080.0,1008,Ziad,Saleh,8.0,Maadi,Active,2025-10-28,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2024-03-20,2024-04-18,19,Library Database
+9298.0,1065,Adam,Fahmy,6.0,Zamalek,Active,2025-07-12,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2025-06-18,2025-07-11,17,Library Database
+9087.0,1020,Rana,Fouad,6.0,Maadi,Active,2025-12-04,511,Winter in Alexandria,Farida Anwar,Historical,117,2016.0,Nile Press,2025-12-03,2025-12-13,7,Library Database
+9006.0,1018,Ahmed,Shafik,9.0,Maadi,Active,2023-01-28,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2025-06-26,2025-07-01,17,Library Database
+9309.0,1068,Layla,Hegazy,8.0,Zamalek,Inactive,2025-02-24,511,Winter in Alexandria,Farida Anwar,Historical,117,2016.0,Nile Press,2024-11-24,2024-12-12,6,Library Database
+9069.0,1010,Nour,Nabil,6.0,Maadi,Active,2024-05-15,505,Letters to the Nile,Aya Hafez,Historical,216,2024.0,Oasis Books,2024-06-14,2024-07-10,18,Library Database
+9216.0,1050,Fares,Adel,6.0,Heliopolis,Inactive,2025-09-10,519,Kites Over Cairo,Jasmine Wahdan,Friendship,157,2014.0,Nile Press,2024-08-07,Not recorded,11,Library Database
+9191.0,1027,Mostafa,Fouad,9.0,Nasr City,Active,2023-09-25,505,Letters to the Nile,Aya Hafez,Historical,216,2024.0,Oasis Books,2024-08-05,2024-08-29,18,Library Database
+9013.0,1002,Fares,Saleh,9.0,Maadi,Active,Unknown,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2024-02-16,2024-02-29,2,Library Database
+9061.0,1016,Dina,Rashad,8.0,Maadi,Active,2023-04-24,505,Letters to the Nile,Aya Hafez,Historical,216,2024.0,Oasis Books,2025-04-28,2025-05-20,7,Library Database
+9295.0,1061,Ziad,Fahmy,9.0,Zamalek,Inactive,2023-04-27,513,Circuits for Beginners,Galal Mounir,Science,294,2021.0,Oasis Books,2025-12-12,2026-01-01,8,Library Database
+9363.0,1079,Rana,Osman,8.0,Shubra,Active,2024-10-27,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2024-12-23,2025-01-15,10,Library Database
+9102.0,1010,Nour,Nabil,6.0,Maadi,Active,2024-05-15,502,Desert Compass,Amina Darwish,Adventure,109,2018.0,Delta House,2024-10-05,Not recorded,18,Library Database
+9287.0,1065,Adam,Fahmy,6.0,Zamalek,Active,2025-07-12,532,The Last Bookmark,Samir Zohdy,Friendship,337,2017.0,Oasis Books,2024-04-26,2024-05-23,17,Library Database
+9330.0,1072,Seif,Zaki,9.0,Zamalek,Active,2025-10-21,513,Circuits for Beginners,Galal Mounir,Science,294,2021.0,Oasis Books,2025-04-11,2025-05-09,14,Library Database
+9178.0,1024,Youssef,Hegazy,8.0,Nasr City,Inactive,2024-01-04,518,The Ninth Lighthouse,Hani Nagati,Adventure,163,2011.0,Delta House,2025-08-21,2025-09-04,17,Library Database
+9175.0,1027,Mostafa,Fouad,9.0,Nasr City,Active,2023-09-25,513,Circuits for Beginners,Galal Mounir,Science,294,2021.0,Oasis Books,2025-03-04,2025-03-27,18,Library Database
+9267.0,1047,Sara,Rashad,Unknown,Heliopolis,Inactive,2024-06-25,530,The Sandstone Key,Sara Tantawy,Adventure,208,2012.0,Oasis Books,2024-12-05,2024-12-20,16,Library Database
+9159.0,1030,Reem,Osman,Unknown,Nasr City,Active,2025-04-01,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2024-12-11,Not recorded,16,Library Database
+9037.0,1008,Ziad,Saleh,8.0,Maadi,Active,2025-10-28,509,Marbles and Mirrors,Diaa Sultan,Mystery,221,2011.0,Nile Press,2024-01-02,2024-01-22,19,Library Database
+9264.0,1059,Lina,Halim,7.0,Heliopolis,Active,2024-01-06,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2025-02-01,2025-02-13,7,Library Database
+9254.0,1059,Lina,Halim,7.0,Heliopolis,Active,2024-01-06,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2025-10-23,2025-11-07,7,Library Database
+9259.0,1057,Ahmed,Fahmy,8.0,Heliopolis,Active,2024-01-12,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2025-11-16,2025-11-30,10,Library Database
+9010.0,1009,Hassan,Saleh,6.0,Maadi,Active,2025-04-25,513,Circuits for Beginners,Galal Mounir,Science,294,2021.0,Oasis Books,2025-07-22,2025-08-16,1,Library Database
+9347.0,1075,Malak,Fahmy,7.0,Shubra,Active,2024-10-28,519,Kites Over Cairo,Jasmine Wahdan,Friendship,157,2014.0,Nile Press,2025-07-17,2025-07-31,9,Library Database
+9156.0,1032,Nada,Zaki,7.0,Nasr City,Active,2025-10-19,503,The Lantern Maker,Adel Roushdy,Historical,259,Unknown,Nile Press,2025-02-13,2025-03-14,6,Library Database
+9147.0,1028,Hassan,Adel,9.0,Nasr City,Active,2025-11-12,512,The Cartographer's Cat,Farida Anwar,Adventure,238,2022.0,Delta House,2025-10-05,2025-11-01,3,Library Database
+9125.0,1039,Nada,Riad,7.0,Nasr City,Active,Unknown,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2025-06-17,Not recorded,2,Library Database
+9168.0,1030,Reem,Osman,Unknown,Nasr City,Active,2025-04-01,513,Circuits for Beginners,Galal Mounir,Science,294,2021.0,Oasis Books,2025-09-13,2025-09-23,16,Library Database
+9270.0,1057,Ahmed,Fahmy,8.0,Heliopolis,Active,2024-01-12,517,Shadows on the Corniche,Hani Nagati,Mystery,338,2015.0,Delta House,2024-12-08,2024-12-30,10,Library Database
+9068.0,1003,Bassel,Hegazy,6.0,Maadi,Active,2025-04-23,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2025-11-14,2025-12-03,9,Library Database
+9327.0,1065,Adam,Fahmy,6.0,Zamalek,Active,2025-07-12,513,Circuits for Beginners,Galal Mounir,Science,294,2021.0,Oasis Books,2025-03-09,2025-04-01,17,Library Database
+9273.0,1047,Sara,Rashad,Unknown,Heliopolis,Inactive,2024-06-25,510,The Missing Metronome,Diaa Sultan,Mystery,134,2013.0,Cairo Young Readers,2024-12-07,2025-01-05,16,Library Database
+9301.0,1062,Tarek,Adel,7.0,Zamalek,Active,2023-01-22,519,Kites Over Cairo,Jasmine Wahdan,Friendship,157,2014.0,Nile Press,2024-11-10,2024-11-23,7,Library Database
+9296.0,1065,Adam,Fahmy,6.0,Zamalek,Active,2025-07-12,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2024-12-15,2025-01-11,17,Library Database
+9074.0,1003,Bassel,Hegazy,6.0,Maadi,Active,2025-04-23,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2024-06-19,2024-07-06,9,Library Database
+9368.0,1079,Rana,Osman,8.0,Shubra,Active,2024-10-27,525,Storms and Sailboats,Mahmoud Rafei,Adventure,297,2015.0,Oasis Books,2025-02-12,2025-03-10,10,Library Database
+9233.0,1059,Lina,Halim,7.0,Heliopolis,Active,2024-01-06,512,The Cartographer's Cat,Farida Anwar,Adventure,238,2022.0,Delta House,2024-12-08,2024-12-15,7,Library Database
+9200.0,1060,Layla,Wahba,7.0,Heliopolis,Active,2024-03-26,509,Marbles and Mirrors,Diaa Sultan,Mystery,221,2011.0,Nile Press,2024-12-08,Not recorded,2,Library Database
+9349.0,1077,Lina,Rashad,6.0,Shubra,Active,2023-07-08,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2024-03-04,2024-04-02,6,Library Database
+9350.0,1080,Bassel,Wahba,9.0,Shubra,Active,2023-12-28,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2025-06-22,2025-07-17,2,Library Database
+9345.0,1075,Malak,Fahmy,7.0,Shubra,Active,2024-10-28,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2025-02-03,2025-03-01,9,Library Database
+9195.0,1024,Youssef,Hegazy,8.0,Nasr City,Inactive,2024-01-04,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2025-02-22,2025-03-17,17,Library Database
+9325.0,1072,Seif,Zaki,9.0,Zamalek,Active,2025-10-21,519,Kites Over Cairo,Jasmine Wahdan,Friendship,157,2014.0,Nile Press,2024-01-11,Not recorded,14,Library Database
+9245.0,1044,Sherif,Saleh,7.0,Heliopolis,Active,2024-02-19,519,Kites Over Cairo,Jasmine Wahdan,Friendship,157,2014.0,Nile Press,2024-12-13,2024-12-21,21,Library Database
+9146.0,1034,Aya,Wahba,9.0,Nasr City,Active,2025-01-22,509,Marbles and Mirrors,Diaa Sultan,Mystery,221,2011.0,Nile Press,2025-02-23,2025-03-14,25,Library Database
+9379.0,1062,Tarek,Adel,7.0,Zamalek,Active,2023-01-22,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2024-12-18,2024-12-26,7,Library Database
+9374.0,1080,Bassel,Wahba,9.0,Shubra,Active,2023-12-28,505,Letters to the Nile,Aya Hafez,Historical,216,2024.0,Oasis Books,2024-08-05,2024-08-12,2,Library Database
+9107.0,1024,Youssef,Hegazy,8.0,Nasr City,Inactive,2024-01-04,505,Letters to the Nile,Aya Hafez,Historical,216,2024.0,Oasis Books,2024-09-24,2024-10-12,17,Library Database
+9029.0,1005,Youssef,Halim,9.0,Maadi,Active,2024-05-05,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2025-03-07,2025-03-29,3,Library Database
+9108.0,1024,Youssef,Hegazy,8.0,Nasr City,Inactive,2024-01-04,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2025-02-02,2025-02-27,17,Library Database
+9201.0,1055,Mostafa,Kamel,9.0,Heliopolis,Active,2025-01-04,531,Voices in the Library,Samir Zohdy,Friendship,272,2018.0,Oasis Books,2025-11-24,2025-12-16,2,Library Database
+9253.0,1058,Lina,Mansour,8.0,Heliopolis,Active,2025-07-20,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2025-06-15,2025-07-10,3,Library Database
+9334.0,1065,Adam,Fahmy,6.0,Zamalek,Active,2025-07-12,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2025-12-20,2026-01-05,17,Library Database
+9160.0,1030,Reem,Osman,Unknown,Nasr City,Active,2025-04-01,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2024-06-20,2024-07-07,16,Library Database
+9180.0,1034,Aya,Wahba,9.0,Nasr City,Active,2025-01-22,529,Riddles of the Red Sea,Sara Tantawy,Mystery,298,Unknown,Cairo Young Readers,2024-07-27,2024-08-02,25,Library Database
+9344.0,1076,Dina,Wahba,7.0,Shubra,Active,2025-12-13,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2024-09-12,Not recorded,7,Library Database
+9004.0,1013,Ziad,Fouad,Unknown,Maadi,Active,2025-06-27,519,Kites Over Cairo,Jasmine Wahdan,Friendship,157,2014.0,Nile Press,2025-07-27,2025-08-16,2,Library Database
+9224.0,1057,Ahmed,Fahmy,8.0,Heliopolis,Active,2024-01-12,513,Circuits for Beginners,Galal Mounir,Science,294,2021.0,Oasis Books,2025-05-25,Not recorded,10,Library Database
+9235.0,1047,Sara,Rashad,Unknown,Heliopolis,Inactive,2024-06-25,516,The Beekeeper's Almanac,Hoda Bakry,Nature,241,2010.0,Nile Press,2024-02-16,Not recorded,16,Library Database
+9118.0,1030,Reem,Osman,Unknown,Nasr City,Active,2025-04-01,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2024-05-12,Not recorded,16,Library Database
+9381.0,1079,Rana,Osman,8.0,Shubra,Active,2024-10-27,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2025-05-30,2025-06-18,10,Library Database
+9071.0,1003,Bassel,Hegazy,6.0,Maadi,Active,2025-04-23,503,The Lantern Maker,Adel Roushdy,Historical,259,Unknown,Nile Press,2024-03-25,2024-04-09,9,Library Database
+9220.0,1047,Sara,Rashad,Unknown,Heliopolis,Inactive,2024-06-25,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2025-08-04,Not recorded,16,Library Database
+9167.0,1028,Hassan,Adel,9.0,Nasr City,Active,2025-11-12,503,The Lantern Maker,Adel Roushdy,Historical,259,Unknown,Nile Press,2025-12-24,2026-01-02,3,Library Database
+9320.0,1073,Yassin,Kamel,7.0,Zamalek,Inactive,2025-08-26,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2025-07-19,2025-08-13,2,Library Database
+9300.0,1061,Ziad,Fahmy,9.0,Zamalek,Inactive,2023-04-27,528,The Glass Beehive,Mona Kholoussy,Nature,114,2010.0,Delta House,2024-08-15,2024-09-02,8,Library Database
+9364.0,1077,Lina,Rashad,6.0,Shubra,Active,2023-07-08,513,Circuits for Beginners,Galal Mounir,Science,294,2021.0,Oasis Books,2024-08-18,2024-09-07,6,Library Database
+9035.0,1020,Rana,Fouad,6.0,Maadi,Active,2025-12-04,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2024-08-01,2024-08-23,7,Library Database
+9382.0,1076,Dina,Wahba,7.0,Shubra,Active,2025-12-13,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2025-02-26,2025-03-08,7,Library Database
+9133.0,1034,Aya,Wahba,9.0,Nasr City,Active,2025-01-22,519,Kites Over Cairo,Jasmine Wahdan,Friendship,157,2014.0,Nile Press,2025-05-28,2025-06-24,25,Library Database
+9276.0,1050,Fares,Adel,6.0,Heliopolis,Inactive,2025-09-10,514,The Robot in Row Nine,Galal Mounir,Science Fiction,328,2023.0,Cairo Young Readers,2025-06-28,2025-07-08,11,Library Database
+9104.0,1018,Ahmed,Shafik,9.0,Maadi,Active,2023-01-28,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2024-05-15,Not recorded,17,Library Database
+9367.0,1079,Rana,Osman,8.0,Shubra,Active,2024-10-27,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2024-03-19,2024-03-28,10,Library Database
+9373.0,1079,Rana,Osman,8.0,Shubra,Active,2024-10-27,508,The Quiet Observatory,Dalia Serry,Science,306,2011.0,Oasis Books,2024-03-20,2024-04-19,10,Library Database
+9217.0,1047,Sara,Rashad,Unknown,Heliopolis,Inactive,2024-06-25,530,The Sandstone Key,Sara Tantawy,Adventure,208,2012.0,Oasis Books,2024-04-07,Not recorded,16,Library Database
+9022.0,1010,Nour,Nabil,6.0,Maadi,Active,2024-05-15,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2025-11-14,2025-12-03,18,Library Database
+9065.0,1016,Dina,Rashad,8.0,Maadi,Active,2023-04-24,509,Marbles and Mirrors,Diaa Sultan,Mystery,221,2011.0,Nile Press,2024-12-21,Not recorded,7,Library Database
+9099.0,1018,Ahmed,Shafik,9.0,Maadi,Active,2023-01-28,506,The Paper Boat Club,Aya Hafez,Friendship,183,Unknown,Nile Press,2025-10-10,2025-11-09,17,Library Database
+9109.0,1034,Aya,Wahba,9.0,Nasr City,Active,2025-01-22,512,The Cartographer's Cat,Farida Anwar,Adventure,238,2022.0,Delta House,2024-08-20,2024-09-14,25,Library Database
+9086.0,1018,Ahmed,Shafik,9.0,Maadi,Active,2023-01-28,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2024-06-20,2024-06-29,17,Library Database
+9089.0,1010,Nour,Nabil,6.0,Maadi,Active,2024-05-15,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2025-06-22,2025-07-22,18,Library Database
+9230.0,1050,Fares,Adel,6.0,Heliopolis,Inactive,2025-09-10,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2025-09-10,2025-10-07,11,Library Database
+9062.0,1010,Nour,Nabil,6.0,Maadi,Active,2024-05-15,520,The Copper Telescope,Jasmine Wahdan,Science Fiction,136,2009.0,Oasis Books,2024-07-28,2024-08-26,18,Library Database
+9076.0,1008,Ziad,Saleh,8.0,Maadi,Active,2025-10-28,529,Riddles of the Red Sea,Sara Tantawy,Mystery,298,Unknown,Cairo Young Readers,2025-12-12,2025-12-20,19,Library Database
+9265.0,1049,Ahmed,Gamal,6.0,Heliopolis,Active,2023-06-10,513,Circuits for Beginners,Galal Mounir,Science,294,2021.0,Oasis Books,2024-08-12,2024-09-10,1,Library Database
+9258.0,1050,Fares,Adel,6.0,Heliopolis,Inactive,2025-09-10,529,Riddles of the Red Sea,Sara Tantawy,Mystery,298,Unknown,Cairo Young Readers,2025-12-07,2025-12-21,11,Library Database
+9180.0,1034,Aya,Wahba,9.0,Nasr City,Active,2025-01-22,529,Riddles of the Red Sea,Sara Tantawy,Mystery,298,Unknown,Cairo Young Readers,2024-07-27,2024-08-02,25,Library Database
+9203.0,1057,Ahmed,Fahmy,8.0,Heliopolis,Active,2024-01-12,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2025-10-25,Not recorded,10,Library Database
+9041.0,1010,Nour,Nabil,6.0,Maadi,Active,2024-05-15,506,The Paper Boat Club,Aya Hafez,Friendship,183,Unknown,Nile Press,2025-02-22,2025-03-19,18,Library Database
+9154.0,1030,Reem,Osman,Unknown,Nasr City,Active,2025-04-01,525,Storms and Sailboats,Mahmoud Rafei,Adventure,297,2015.0,Oasis Books,2025-05-18,2025-05-26,16,Library Database
+9285.0,1071,Jana,Hegazy,8.0,Zamalek,Active,2024-09-27,513,Circuits for Beginners,Galal Mounir,Science,294,2021.0,Oasis Books,2025-02-24,Not recorded,2,Library Database
+9121.0,1027,Mostafa,Fouad,9.0,Nasr City,Active,2023-09-25,522,The Puzzle Merchant,Karim Elwy,Mystery,104,2016.0,Cairo Young Readers,2025-02-24,2025-03-14,18,Library Database
+9244.0,1050,Fares,Adel,6.0,Heliopolis,Inactive,2025-09-10,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2025-04-23,2025-05-06,11,Library Database
+9275.0,1047,Sara,Rashad,Unknown,Heliopolis,Inactive,2024-06-25,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2025-09-21,2025-10-08,16,Library Database
+9215.0,1044,Sherif,Saleh,7.0,Heliopolis,Active,2024-02-19,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2024-02-07,Not recorded,21,Library Database
+9268.0,1047,Sara,Rashad,Unknown,Heliopolis,Inactive,2024-06-25,503,The Lantern Maker,Adel Roushdy,Historical,259,Unknown,Nile Press,2025-06-16,2025-07-14,16,Library Database
+9314.0,1072,Seif,Zaki,9.0,Zamalek,Active,2025-10-21,522,The Puzzle Merchant,Karim Elwy,Mystery,104,2016.0,Cairo Young Readers,2024-08-13,2024-09-02,14,Library Database
+9299.0,1072,Seif,Zaki,9.0,Zamalek,Active,2025-10-21,521,A Garden of Equations,Karim Elwy,Science,211,2024.0,Cairo Young Readers,2024-01-04,2024-01-23,14,Library Database
+9353.0,1075,Malak,Fahmy,7.0,Shubra,Active,2024-10-28,528,The Glass Beehive,Mona Kholoussy,Nature,114,2010.0,Delta House,2025-12-13,2025-12-30,9,Library Database
+9117.0,1026,Nada,Saleh,7.0,Nasr City,Inactive,2023-11-16,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2025-09-13,Not recorded,3,Library Database
+9212.0,1044,Sherif,Saleh,7.0,Heliopolis,Active,2024-02-19,512,The Cartographer's Cat,Farida Anwar,Adventure,238,2022.0,Delta House,2024-09-14,Not recorded,21,Library Database
+9278.0,1047,Sara,Rashad,Unknown,Heliopolis,Inactive,2024-06-25,506,The Paper Boat Club,Aya Hafez,Friendship,183,Unknown,Nile Press,2024-03-12,2024-04-02,16,Library Database
+9177.0,1027,Mostafa,Fouad,9.0,Nasr City,Active,2023-09-25,513,Circuits for Beginners,Galal Mounir,Science,294,2021.0,Oasis Books,2024-01-18,Not recorded,18,Library Database
+9044.0,1018,Ahmed,Shafik,9.0,Maadi,Active,2023-01-28,503,The Lantern Maker,Adel Roushdy,Historical,259,Unknown,Nile Press,2024-10-07,Not recorded,17,Library Database
+9329.0,1062,Tarek,Adel,7.0,Zamalek,Active,2023-01-22,513,Circuits for Beginners,Galal Mounir,Science,294,2021.0,Oasis Books,2025-03-06,Not recorded,7,Library Database
+9078.0,1008,Ziad,Saleh,8.0,Maadi,Active,2025-10-28,521,A Garden of Equations,Karim Elwy,Science,211,2024.0,Cairo Young Readers,2024-09-21,2024-10-12,19,Library Database
+9032.0,1011,Menna,Halim,8.0,Maadi,Active,2024-04-22,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2024-11-24,2024-12-11,2,Library Database
+9289.0,1072,Seif,Zaki,9.0,Zamalek,Active,2025-10-21,522,The Puzzle Merchant,Karim Elwy,Mystery,104,2016.0,Cairo Young Readers,2025-09-09,2025-09-19,14,Library Database
+9138.0,1039,Nada,Riad,7.0,Nasr City,Active,Unknown,516,The Beekeeper's Almanac,Hoda Bakry,Nature,241,2010.0,Nile Press,2025-08-22,2025-08-31,2,Library Database
+9334.0,1065,Adam,Fahmy,6.0,Zamalek,Active,2025-07-12,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2025-12-20,2026-01-05,17,Library Database
+9306.0,1074,Mostafa,Saleh,8.0,Zamalek,Active,2025-11-21,510,The Missing Metronome,Diaa Sultan,Mystery,134,2013.0,Cairo Young Readers,2024-08-03,2024-08-10,2,Library Database
+9239.0,1050,Fares,Adel,6.0,Heliopolis,Inactive,2025-09-10,519,Kites Over Cairo,Jasmine Wahdan,Friendship,157,2014.0,Nile Press,2025-02-10,2025-02-22,11,Library Database
+9226.0,1044,Sherif,Saleh,7.0,Heliopolis,Active,2024-02-19,519,Kites Over Cairo,Jasmine Wahdan,Friendship,157,2014.0,Nile Press,2025-03-18,Not recorded,21,Library Database
+9135.0,1034,Aya,Wahba,9.0,Nasr City,Active,2025-01-22,506,The Paper Boat Club,Aya Hafez,Friendship,183,Unknown,Nile Press,2025-01-12,2025-01-28,25,Library Database
+9023.0,1018,Ahmed,Shafik,9.0,Maadi,Active,2023-01-28,503,The Lantern Maker,Adel Roushdy,Historical,259,Unknown,Nile Press,2025-08-04,2025-08-27,17,Library Database
+9229.0,1047,Sara,Rashad,Unknown,Heliopolis,Inactive,2024-06-25,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2025-11-16,2025-12-08,16,Library Database
+9096.0,1022,Youssef,Fouad,7.0,Maadi,Active,2025-02-28,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2025-02-17,2025-03-17,6,Library Database
+9312.0,1068,Layla,Hegazy,8.0,Zamalek,Inactive,2025-02-24,506,The Paper Boat Club,Aya Hafez,Friendship,183,Unknown,Nile Press,2025-12-01,Not recorded,6,Library Database
+9196.0,1030,Reem,Osman,Unknown,Nasr City,Active,2025-04-01,526,The Clockwork Orchard,Mahmoud Rafei,Science Fiction,125,2016.0,Delta House,2025-01-15,2025-02-02,16,Library Database
+9190.0,1030,Reem,Osman,Unknown,Nasr City,Active,2025-04-01,502,Desert Compass,Amina Darwish,Adventure,109,2018.0,Delta House,2025-12-04,2025-12-18,16,Library Database
+9095.0,1002,Fares,Saleh,9.0,Maadi,Active,Unknown,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2024-06-25,2024-07-07,2,Library Database
+9199.0,1053,Adam,Shafik,9.0,Heliopolis,Active,2024-01-03,518,The Ninth Lighthouse,Hani Nagati,Adventure,163,2011.0,Delta House,2024-11-28,2024-12-08,5,Library Database
+9279.0,1047,Sara,Rashad,Unknown,Heliopolis,Inactive,2024-06-25,514,The Robot in Row Nine,Galal Mounir,Science Fiction,328,2023.0,Cairo Young Readers,2025-07-06,2025-07-28,16,Library Database
+9047.0,1007,Sherif,Fouad,6.0,Maadi,Active,2025-08-18,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2024-10-11,2024-10-24,3,Library Database
+9351.0,1075,Malak,Fahmy,7.0,Shubra,Active,2024-10-28,514,The Robot in Row Nine,Galal Mounir,Science Fiction,328,2023.0,Cairo Young Readers,2024-01-03,2024-01-28,9,Library Database
+9251.0,1046,Amir,Fouad,7.0,Heliopolis,Active,2025-12-11,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2024-06-09,Not recorded,1,Library Database
+9242.0,1047,Sara,Rashad,Unknown,Heliopolis,Inactive,2024-06-25,520,The Copper Telescope,Jasmine Wahdan,Science Fiction,136,2009.0,Oasis Books,2025-06-01,2025-07-01,16,Library Database
+9204.0,1057,Ahmed,Fahmy,8.0,Heliopolis,Active,2024-01-12,506,The Paper Boat Club,Aya Hafez,Friendship,183,Unknown,Nile Press,2024-02-20,2024-03-15,10,Library Database
+9158.0,1040,Dina,Adel,9.0,Nasr City,Active,2025-12-26,513,Circuits for Beginners,Galal Mounir,Science,294,2021.0,Oasis Books,2025-03-07,2025-03-24,2,Library Database
+9060.0,1010,Nour,Nabil,6.0,Maadi,Active,2024-05-15,527,Notes from the Delta,Mona Kholoussy,Nature,328,2017.0,Delta House,2024-05-20,2024-05-28,18,Library Database
+9243.0,1060,Layla,Wahba,7.0,Heliopolis,Active,2024-03-26,513,Circuits for Beginners,Galal Mounir,Science,294,2021.0,Oasis Books,2025-09-13,2025-10-09,2,Library Database
+9042.0,1010,Nour,Nabil,6.0,Maadi,Active,2024-05-15,509,Marbles and Mirrors,Diaa Sultan,Mystery,221,2011.0,Nile Press,2024-02-28,Not recorded,18,Library Database
+9150.0,1024,Youssef,Hegazy,8.0,Nasr City,Inactive,2024-01-04,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2025-10-14,2025-10-24,17,Library Database
+9377.0,1034,Aya,Wahba,9.0,Nasr City,Active,2025-01-22,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2025-03-25,2025-04-06,25,Library Database
+9356.0,1076,Dina,Wahba,7.0,Shubra,Active,2025-12-13,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2025-03-14,2025-04-13,7,Library Database
+9014.0,1010,Nour,Nabil,6.0,Maadi,Active,2024-05-15,519,Kites Over Cairo,Jasmine Wahdan,Friendship,157,2014.0,Nile Press,2024-06-28,2024-07-20,18,Library Database
+9346.0,1076,Dina,Wahba,7.0,Shubra,Active,2025-12-13,519,Kites Over Cairo,Jasmine Wahdan,Friendship,157,2014.0,Nile Press,2024-04-27,Not recorded,7,Library Database
+9103.0,1003,Bassel,Hegazy,6.0,Maadi,Active,2025-04-23,513,Circuits for Beginners,Galal Mounir,Science,294,2021.0,Oasis Books,2025-09-04,2025-09-25,9,Library Database
+9246.0,1044,Sherif,Saleh,7.0,Heliopolis,Active,2024-02-19,529,Riddles of the Red Sea,Sara Tantawy,Mystery,298,Unknown,Cairo Young Readers,2025-06-25,2025-07-04,21,Library Database
+9308.0,1072,Seif,Zaki,9.0,Zamalek,Active,2025-10-21,525,Storms and Sailboats,Mahmoud Rafei,Adventure,297,2015.0,Oasis Books,2024-02-17,2024-03-12,14,Library Database
+9321.0,1070,Ahmed,Zaki,9.0,Zamalek,Active,2025-07-22,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2025-12-28,2026-01-09,3,Library Database
+9194.0,1024,Youssef,Hegazy,8.0,Nasr City,Inactive,2024-01-04,513,Circuits for Beginners,Galal Mounir,Science,294,2021.0,Oasis Books,2024-09-17,2024-10-09,17,Library Database
+9045.0,1008,Ziad,Saleh,8.0,Maadi,Active,2025-10-28,520,The Copper Telescope,Jasmine Wahdan,Science Fiction,136,2009.0,Oasis Books,2024-05-28,Not recorded,19,Library Database
+9219.0,1047,Sara,Rashad,Unknown,Heliopolis,Inactive,2024-06-25,506,The Paper Boat Club,Aya Hafez,Friendship,183,Unknown,Nile Press,2025-05-13,2025-06-07,16,Library Database
+9002.0,1020,Rana,Fouad,6.0,Maadi,Active,2025-12-04,515,Songs of the Oasis,Hoda Bakry,Poetry,316,2022.0,Cairo Young Readers,2024-12-06,2024-12-11,7,Library Database
+9185.0,1026,Nada,Saleh,7.0,Nasr City,Inactive,2023-11-16,519,Kites Over Cairo,Jasmine Wahdan,Friendship,157,2014.0,Nile Press,2025-10-22,2025-11-01,3,Library Database
+9359.0,1077,Lina,Rashad,6.0,Shubra,Active,2023-07-08,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2025-01-26,Not recorded,6,Library Database
+9079.0,1008,Ziad,Saleh,8.0,Maadi,Active,2025-10-28,520,The Copper Telescope,Jasmine Wahdan,Science Fiction,136,2009.0,Oasis Books,2025-12-27,2026-01-05,19,Library Database
+9252.0,1054,Retaj,Fahmy,6.0,Heliopolis,Inactive,2024-03-21,513,Circuits for Beginners,Galal Mounir,Science,294,2021.0,Oasis Books,2024-08-04,2024-08-09,6,Library Database
+9282.0,1057,Ahmed,Fahmy,8.0,Heliopolis,Active,2024-01-12,530,The Sandstone Key,Sara Tantawy,Adventure,208,2012.0,Oasis Books,2025-07-22,2025-08-18,10,Library Database
+9293.0,1071,Jana,Hegazy,8.0,Zamalek,Active,2024-09-27,525,Storms and Sailboats,Mahmoud Rafei,Adventure,297,2015.0,Oasis Books,2025-08-05,2025-08-18,2,Library Database
+9202.0,1047,Sara,Rashad,Unknown,Heliopolis,Inactive,2024-06-25,506,The Paper Boat Club,Aya Hafez,Friendship,183,Unknown,Nile Press,2025-06-05,2025-07-03,16,Library Database
+9026.0,1018,Ahmed,Shafik,9.0,Maadi,Active,2023-01-28,506,The Paper Boat Club,Aya Hafez,Friendship,183,Unknown,Nile Press,2025-04-21,2025-05-04,17,Library Database
+9050.0,1003,Bassel,Hegazy,6.0,Maadi,Active,2025-04-23,521,A Garden of Equations,Karim Elwy,Science,211,2024.0,Cairo Young Readers,2025-08-21,Not recorded,9,Library Database
+9122.0,1034,Aya,Wahba,9.0,Nasr City,Active,2025-01-22,525,Storms and Sailboats,Mahmoud Rafei,Adventure,297,2015.0,Oasis Books,2025-06-04,2025-06-30,25,Library Database
+9153.0,1030,Reem,Osman,Unknown,Nasr City,Active,2025-04-01,530,The Sandstone Key,Sara Tantawy,Adventure,208,2012.0,Oasis Books,2024-10-12,2024-10-26,16,Library Database
+9145.0,1034,Aya,Wahba,9.0,Nasr City,Active,2025-01-22,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2025-11-10,2025-12-10,25,Library Database
+9339.0,1073,Yassin,Kamel,7.0,Zamalek,Inactive,2025-08-26,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2025-02-02,Not recorded,2,Library Database
+9136.0,1030,Reem,Osman,Unknown,Nasr City,Active,2025-04-01,532,The Last Bookmark,Samir Zohdy,Friendship,337,2017.0,Oasis Books,2024-10-03,2024-10-20,16,Library Database
+9277.0,1057,Ahmed,Fahmy,8.0,Heliopolis,Active,2024-01-12,519,Kites Over Cairo,Jasmine Wahdan,Friendship,157,2014.0,Nile Press,2025-10-19,2025-10-28,10,Library Database
+9284.0,1062,Tarek,Adel,7.0,Zamalek,Active,2023-01-22,513,Circuits for Beginners,Galal Mounir,Science,294,2021.0,Oasis Books,2025-09-27,2025-10-26,7,Library Database
+9210.0,1044,Sherif,Saleh,7.0,Heliopolis,Active,2024-02-19,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2025-09-11,2025-09-29,21,Library Database
+9098.0,1008,Ziad,Saleh,8.0,Maadi,Active,2025-10-28,525,Storms and Sailboats,Mahmoud Rafei,Adventure,297,2015.0,Oasis Books,2024-12-15,2024-12-31,19,Library Database
+9106.0,1034,Aya,Wahba,9.0,Nasr City,Active,2025-01-22,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2025-08-20,2025-08-27,25,Library Database
+9170.0,1034,Aya,Wahba,9.0,Nasr City,Active,2025-01-22,522,The Puzzle Merchant,Karim Elwy,Mystery,104,2016.0,Cairo Young Readers,2025-10-16,2025-10-28,25,Library Database
+9052.0,1019,Mostafa,Wahba,6.0,Maadi,Inactive,2024-07-20,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2024-06-20,2024-06-29,3,Library Database
+9028.0,1017,Adam,Badr,9.0,Maadi,Active,2025-07-12,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2025-01-19,2025-01-28,2,Library Database
+9081.0,1017,Adam,Badr,9.0,Maadi,Active,2025-07-12,502,Desert Compass,Amina Darwish,Adventure,109,2018.0,Delta House,2025-08-25,2025-09-17,2,Library Database
+9223.0,1050,Fares,Adel,6.0,Heliopolis,Inactive,2025-09-10,510,The Missing Metronome,Diaa Sultan,Mystery,134,2013.0,Cairo Young Readers,2024-04-11,2024-05-04,11,Library Database
+9311.0,1065,Adam,Fahmy,6.0,Zamalek,Active,2025-07-12,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2025-06-26,2025-07-09,17,Library Database
+9085.0,1018,Ahmed,Shafik,9.0,Maadi,Active,2023-01-28,525,Storms and Sailboats,Mahmoud Rafei,Adventure,297,2015.0,Oasis Books,2025-08-19,2025-09-18,17,Library Database
+9335.0,1065,Adam,Fahmy,6.0,Zamalek,Active,2025-07-12,513,Circuits for Beginners,Galal Mounir,Science,294,2021.0,Oasis Books,2024-12-18,2024-12-30,17,Library Database
+9221.0,1055,Mostafa,Kamel,9.0,Heliopolis,Active,2025-01-04,520,The Copper Telescope,Jasmine Wahdan,Science Fiction,136,2009.0,Oasis Books,2025-04-12,2025-04-18,2,Library Database
+9016.0,1016,Dina,Rashad,8.0,Maadi,Active,2023-04-24,527,Notes from the Delta,Mona Kholoussy,Nature,328,2017.0,Delta House,2024-12-03,2024-12-11,7,Library Database
+9361.0,1075,Malak,Fahmy,7.0,Shubra,Active,2024-10-28,524,The Weaver's Daughter,Laila Shokry,Historical,114,2016.0,Cairo Young Readers,2024-04-19,Not recorded,9,Library Database
+9248.0,1044,Sherif,Saleh,7.0,Heliopolis,Active,2024-02-19,514,The Robot in Row Nine,Galal Mounir,Science Fiction,328,2023.0,Cairo Young Readers,2025-07-01,2025-07-18,21,Library Database
+9315.0,1068,Layla,Hegazy,8.0,Zamalek,Inactive,2025-02-24,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2024-06-11,2024-07-04,6,Library Database
+9305.0,1062,Tarek,Adel,7.0,Zamalek,Active,2023-01-22,519,Kites Over Cairo,Jasmine Wahdan,Friendship,157,2014.0,Nile Press,2024-01-23,2024-01-31,7,Library Database
+9174.0,1024,Youssef,Hegazy,8.0,Nasr City,Inactive,2024-01-04,528,The Glass Beehive,Mona Kholoussy,Nature,114,2010.0,Delta House,2025-12-16,2026-01-07,17,Library Database
+9048.0,1003,Bassel,Hegazy,6.0,Maadi,Active,2025-04-23,519,Kites Over Cairo,Jasmine Wahdan,Friendship,157,2014.0,Nile Press,2024-12-03,2025-01-01,9,Library Database
+9281.0,1044,Sherif,Saleh,7.0,Heliopolis,Active,2024-02-19,525,Storms and Sailboats,Mahmoud Rafei,Adventure,297,2015.0,Oasis Books,2024-06-01,2024-06-12,21,Library Database
+9039.0,1018,Ahmed,Shafik,9.0,Maadi,Active,2023-01-28,513,Circuits for Beginners,Galal Mounir,Science,294,2021.0,Oasis Books,2024-07-21,2024-08-10,17,Library Database
+9083.0,1011,Menna,Halim,8.0,Maadi,Active,2024-04-22,516,The Beekeeper's Almanac,Hoda Bakry,Nature,241,2010.0,Nile Press,2025-10-02,2025-10-09,2,Library Database
+9193.0,1034,Aya,Wahba,9.0,Nasr City,Active,2025-01-22,519,Kites Over Cairo,Jasmine Wahdan,Friendship,157,2014.0,Nile Press,2024-09-15,2024-10-01,25,Library Database
+9088.0,1003,Bassel,Hegazy,6.0,Maadi,Active,2025-04-23,519,Kites Over Cairo,Jasmine Wahdan,Friendship,157,2014.0,Nile Press,2025-09-17,2025-10-03,9,Library Database
+9176.0,1027,Mostafa,Fouad,9.0,Nasr City,Active,2023-09-25,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2024-11-08,2024-11-26,18,Library Database
+9280.0,1054,Retaj,Fahmy,6.0,Heliopolis,Inactive,2024-03-21,517,Shadows on the Corniche,Hani Nagati,Mystery,338,2015.0,Delta House,2024-09-06,2024-09-15,6,Library Database
+9054.0,1013,Ziad,Fouad,Unknown,Maadi,Active,2025-06-27,510,The Missing Metronome,Diaa Sultan,Mystery,134,2013.0,Cairo Young Readers,2024-11-21,Not recorded,2,Library Database
+9134.0,1037,Retaj,Kamel,Unknown,Nasr City,Inactive,2023-08-26,516,The Beekeeper's Almanac,Hoda Bakry,Nature,241,2010.0,Nile Press,2025-09-08,2025-09-19,2,Library Database
+9164.0,1034,Aya,Wahba,9.0,Nasr City,Active,2025-01-22,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2024-12-02,2024-12-12,25,Library Database
+9011.0,1022,Youssef,Fouad,7.0,Maadi,Active,2025-02-28,513,Circuits for Beginners,Galal Mounir,Science,294,2021.0,Oasis Books,2024-03-17,Not recorded,6,Library Database
+9151.0,1034,Aya,Wahba,9.0,Nasr City,Active,2025-01-22,528,The Glass Beehive,Mona Kholoussy,Nature,114,2010.0,Delta House,2025-04-25,2025-05-16,25,Library Database
+9018.0,1003,Bassel,Hegazy,6.0,Maadi,Active,2025-04-23,522,The Puzzle Merchant,Karim Elwy,Mystery,104,2016.0,Cairo Young Readers,2025-06-12,2025-06-24,9,Library Database
+9038.0,1007,Sherif,Fouad,6.0,Maadi,Active,2025-08-18,506,The Paper Boat Club,Aya Hafez,Friendship,183,Unknown,Nile Press,2024-07-15,2024-08-12,3,Library Database
+9232.0,1044,Sherif,Saleh,7.0,Heliopolis,Active,2024-02-19,513,Circuits for Beginners,Galal Mounir,Science,294,2021.0,Oasis Books,2025-05-26,2025-06-11,21,Library Database
+9084.0,1008,Ziad,Saleh,8.0,Maadi,Active,2025-10-28,511,Winter in Alexandria,Farida Anwar,Historical,117,2016.0,Nile Press,2024-06-27,2024-07-22,19,Library Database
+9116.0,1024,Youssef,Hegazy,8.0,Nasr City,Inactive,2024-01-04,519,Kites Over Cairo,Jasmine Wahdan,Friendship,157,2014.0,Nile Press,2025-01-10,2025-02-09,17,Library Database
+9352.0,1076,Dina,Wahba,7.0,Shubra,Active,2025-12-13,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2025-02-02,Not recorded,7,Library Database
+9246.0,1044,Sherif,Saleh,7.0,Heliopolis,Active,2024-02-19,529,Riddles of the Red Sea,Sara Tantawy,Mystery,298,Unknown,Cairo Young Readers,2025-06-25,2025-07-04,21,Library Database
+,1026,Nada,Saleh,7.0,Nasr City,Inactive,2023-11-16,522,The Puzzle Merchant,Karim Elwy,Mystery,104,2016.0,Cairo Young Readers,2025-07-11,Not recorded,3,Reading Kickoff
+,1049,Ahmed,Gamal,6.0,Heliopolis,Active,2023-06-10,520,The Copper Telescope,Jasmine Wahdan,Science Fiction,136,2009.0,Oasis Books,2025-07-11,Not recorded,1,Reading Kickoff
+,1062,Tarek,Adel,7.0,Zamalek,Active,2023-01-22,525,Storms and Sailboats,Mahmoud Rafei,Adventure,297,2015.0,Oasis Books,2025-07-05,Not recorded,7,Reading Kickoff
+,1065,Adam,Fahmy,6.0,Zamalek,Active,2025-07-12,520,The Copper Telescope,Jasmine Wahdan,Science Fiction,136,2009.0,Oasis Books,2025-07-07,Not recorded,17,Reading Kickoff
+,1009,Hassan,Saleh,6.0,Maadi,Active,2025-04-25,503,The Lantern Maker,Adel Roushdy,Historical,259,Unknown,Nile Press,2025-07-09,Not recorded,1,Reading Kickoff
+,1022,Youssef,Fouad,7.0,Maadi,Active,2025-02-28,511,Winter in Alexandria,Farida Anwar,Historical,117,2016.0,Nile Press,2025-07-12,Not recorded,6,Reading Kickoff
+,1005,Youssef,Halim,9.0,Maadi,Active,2024-05-05,513,Circuits for Beginners,Galal Mounir,Science,294,2021.0,Oasis Books,2025-07-10,Not recorded,3,Reading Kickoff
+,1058,Lina,Mansour,8.0,Heliopolis,Active,2025-07-20,518,The Ninth Lighthouse,Hani Nagati,Adventure,163,2011.0,Delta House,2025-07-08,Not recorded,3,Reading Kickoff
+,1002,Fares,Saleh,9.0,Maadi,Active,Unknown,521,A Garden of Equations,Karim Elwy,Science,211,2024.0,Cairo Young Readers,2025-07-08,Not recorded,2,Reading Kickoff
+,1041,Nada,Rashad,7.0,Nasr City,Active,2024-04-02,504,Rooftop Astronomers,Adel Roushdy,Science,319,2009.0,Cairo Young Readers,2025-07-05,Not recorded,2,Reading Kickoff
+,1055,Mostafa,Kamel,9.0,Heliopolis,Active,2025-01-04,526,The Clockwork Orchard,Mahmoud Rafei,Science Fiction,125,2016.0,Delta House,2025-07-11,Not recorded,2,Reading Kickoff
+,1061,Ziad,Fahmy,9.0,Zamalek,Inactive,2023-04-27,513,Circuits for Beginners,Galal Mounir,Science,294,2021.0,Oasis Books,2025-07-06,Not recorded,8,Reading Kickoff
+,1007,Sherif,Fouad,6.0,Maadi,Active,2025-08-18,510,The Missing Metronome,Diaa Sultan,Mystery,134,2013.0,Cairo Young Readers,2025-07-07,Not recorded,3,Reading Kickoff
+,1073,Yassin,Kamel,7.0,Zamalek,Inactive,2025-08-26,530,The Sandstone Key,Sara Tantawy,Adventure,208,2012.0,Oasis Books,2025-07-07,Not recorded,2,Reading Kickoff
+,1003,Bassel,Hegazy,6.0,Maadi,Active,2025-04-23,501,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press,2025-07-08,Not recorded,9,Reading Kickoff
+,1017,Adam,Badr,9.0,Maadi,Active,2025-07-12,507,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press,2025-07-11,Not recorded,2,Reading Kickoff
+,1061,Ziad,Fahmy,9.0,Zamalek,Inactive,2023-04-27,504,Rooftop Astronomers,Adel Roushdy,Science,319,2009.0,Cairo Young Readers,2025-07-06,Not recorded,8,Reading Kickoff
+,1041,Nada,Rashad,7.0,Nasr City,Active,2024-04-02,512,The Cartographer's Cat,Farida Anwar,Adventure,238,2022.0,Delta House,2025-07-06,Not recorded,2,Reading Kickoff
