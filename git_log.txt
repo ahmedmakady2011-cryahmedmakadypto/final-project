@@ -1,0 +1,17 @@
+Task 3 - Git Version Control Record
+
+Repository creation:
+git init
+
+Commit history (oldest to newest):
+
+1. 093ab19 - Complete Task 1 data gathering and combination
+   Saved the Task 1 combined dataset and the five-question results.
+
+2. 77a972f - Complete Task 2 data integrity cleaning
+   Saved the cleaned dataset and the Data Integrity Report.
+
+3. 45ffa7e - Complete Task 3 fairness reflection
+   Saved the Data Fairness Reflection.
+
+Note: These commits were created during final project assembly in separate stages. I did not change the timestamps to pretend that the commits were made earlier in the week.
